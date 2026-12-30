@@ -10,6 +10,14 @@
 - [Taklekkasje](https://takjobben.no/taklekkasje/): Sett noe under dryppet, flytt det som kan bli ødelagt, og ta bilder. Meld fra til forsikringsselskapet før du reparerer noe varig. Å tette en lekkasje koster ofte 3 000 til 15 000 kr.
 - [Takrenner](https://takjobben.no/takrenner/): Takrenner må byttes når de lekker i skjøtene, ruster eller har mistet fallet. Prisen avhenger mest av antall meter, høyden på huset og materialet. Ta dem samtidig med taket hvis taket snart skal byttes.
 - [Bytte tak](https://takjobben.no/bytte-tak/): Å bytte tak betyr å rive den gamle tekkingen, sjekke undertaket og legge nytt. Regn med 1 700 til 3 500 kr per m² med takstein. Du slipper ofte å søke når det nye taket ligner det gamle, men sjekk med kommunen.
+- [Shingeltak](https://takjobben.no/takshingel/): Et shingeltak koster rundt 1 100 kr per m² ferdig lagt, og selve shingelen 100 til 200 kr per m². Taket må ha en vinkel på minst 15 grader. Regn med at det varer i 20 til 40 år.
+- [Undertak](https://takjobben.no/undertak/): Nytt undertak koster 300 til 1 200 kr per m², i snitt rundt 600 kr. På et tak på 150 m² blir det omtrent 90 000 kr. Tekking, stillas og riving kommer i tillegg.
+- [Pris på takstein](https://takjobben.no/takstein-pris/): Betongstein koster 80 til 280 kr per m², og tegl 200 til 800 kr. Ferdig lagt med arbeid betaler du ofte 1 700 til 3 500 kr per m² inkludert mva.
+- [Platetak i stål og aluminium](https://takjobben.no/platetak/): Takplater koster 1 500 til 3 200 kr per m² ferdig lagt, i snitt rundt 2 000 kr. Stål er rimeligst. Aluminium veier mindre og ruster ikke, så det passer godt ved sjøen.
+- [Flatt tak](https://takjobben.no/flatt-tak/): Å tekke om et flatt tak koster 670 til 1 800 kr per m². Må du også ha ny isolasjon og bæring, blir det 2 200 til 5 500 kr. Regn med ny tekking hvert 20. til 30. år.
+- [Skifertak](https://takjobben.no/skifertak/): Et skifertak koster 2 300 til 4 500 kr per m² ferdig lagt, i snitt rundt 2 800 kr. Det kan vare i 50 til over 100 år. Taket må være minst 22 grader bratt og tåle høy vekt.
+- [Pipebeslag](https://takjobben.no/pipebeslag/): Et pipebeslag på en vanlig pipe koster 5 000 til 12 000 kr. På en bred pipe er det 10 000 til 20 000 kr. Trengs det stillas, kan det koste like mye som selve beslaget.
+- [Takvindu](https://takjobben.no/takvindu/): Et takvindu koster rundt 15 000 kr i snitt ferdig montert. I et eksempel hos Byggstart kostet to vinduer 50 000 kr, altså 25 000 kr per stykk. Størrelse og tilkomst avgjør mest.
 
 ## Guider
 
@@ -17,10 +25,53 @@
 - [Må jeg søke for å bytte tak?](https://takjobben.no/guider/ma-jeg-soke-for-a-bytte-tak/): Du slipper vanligvis å søke når du legger omtrent samme tak igjen. Du må regne med å søke hvis huset er verneverdig, hvis taket får et helt annet uttrykk, eller hvis du endrer bæringen.
 - [Takstein, stål eller shingel?](https://takjobben.no/guider/takstein-stal-eller-shingel/): Takstein varer lengst for pengene på et vanlig skrått tak. Stål er lett og passer hus som ikke tåler tung stein. Shingel er rimeligst og passer godt på garasje og hytte. På flate tak brukes papp.
 - [Slik sammenligner du taktilbud](https://takjobben.no/guider/sammenligne-taktilbud/): Sjekk at alle tilbudene gjelder samme jobb. Se etter stillas, riving, bortkjøring, undertak, beslag og mva. Mangler noe, ber du firmaet prise det før du sammenligner.
+- [Hva koster nye takrenner?](https://takjobben.no/guider/hva-koster-nye-takrenner/): Nye takrenner i stål koster 350 til 550 kr per meter ferdig montert. En vanlig enebolig ender på 25 000 til 50 000 kr med renner og nedløp. Stillas kan komme i tillegg.
+- [Montere takrenner selv](https://takjobben.no/guider/montere-takrenner/): Takrenna skal falle 3 til 5 mm per meter mot nedløpet. Sett en krok for hver 60 cm, og den første og siste 10 cm fra enden. Et tak som er lengre enn 12 meter, trenger to nedløp.
+- [Takstige og krav fra feieren](https://takjobben.no/guider/takstige-og-feier/): Når du får varsel om feiing, må du sørge for at feieren kommer trygt fram til hele fyringsanlegget. Er taket bratt eller høyt, betyr det fast takstige eller trinn, og en stige som er sikret i toppen.
+- [Etterisolere taket](https://takjobben.no/guider/etterisolere-tak/): Å blåse isolasjon ut på et kaldt loft koster 300 til 700 kr per m². Skråtak fra innsiden koster 800 til 1 200 kr. Gjør du det utenfra når taket byttes, er det 1 400 til 2 500 kr i tillegg.
+- [Mose på taket](https://takjobben.no/guider/mose-pa-taket/): Fjern mosen med kost og et middel laget for tak. Unngå hard høytrykksvask, særlig på eldre stein. Et firma tar 12 000 til 28 000 kr for et tak på 100 til 150 m².
+- [Når må du måke taket?](https://takjobben.no/guider/sno-pa-taket/): Et tak som er bygget for 250 kg per m², tåler rundt 80 cm tørr og gammel snø, eller 60 cm våt. Bygg fra før 1980 tåler ofte mindre. Går dørene tregt, er det på tide å måke.
+- [Istapper og is i takrenna](https://takjobben.no/guider/istapper/): Istapper kommer når varme fra huset smelter snøen, og vannet fryser igjen ved takfoten. Løsningen er å tette luftlekkasjer og isolere loftet bedre. Varmekabel hjelper bare på symptomene.
+- [Eternitt og asbest på taket](https://takjobben.no/guider/eternitt-pa-taket/): Eternitt fra før 1985 kan inneholde asbest. Det er farlig når platene knekkes, sages eller bores i. Å fjerne det koster ofte 800 til 1 200 kr ekstra per m² når taket byttes.
+- [Hvor stort er taket ditt?](https://takjobben.no/guider/hvor-stort-er-taket/): Gang lengden på taket med bredden, målt på bakken og med takutstikket. Gang så med tallet for takvinkelen. Er taket 30 grader, er det 1,15. Et hus på 100 m² på bakken får da 115 m² tak.
+- [Bytte tak på gammelt hus](https://takjobben.no/guider/bytte-tak-pa-gammelt-hus/): Regn med vanlig takpris pluss en reserve på 15 til 20 prosent. På gamle hus finner man ofte råte, skjeve sperrer, manglende undertak og asbest. Er huset verneverdig, må du spørre kommunen først.
+- [Nytt tak på garasjen](https://takjobben.no/guider/garasjetak/): Nytt shingeltak på en garasje koster rundt 30 000 kr for 25 m² og 48 000 kr for 50 m² når et firma gjør det. Gjør du arbeidet selv, betaler du mest for materialer og avfall.
+- [Legge shingel på gammel shingel](https://takjobben.no/guider/legge-shingel-pa-gammel-shingel/): Ja, hvis det bare ligger ett lag fra før, det er flatt og godt festet, og bordene under er tørre. Har shingelen krøllet seg, eller er det mykt når du går på taket, må den gamle av.
+- [Stormskade på taket](https://takjobben.no/guider/stormskade-pa-taket/): Hold folk unna, ta bilder og meld skaden til forsikringen samme dag. Få noen til å dekke til hullet når vinden har gitt seg. Ikke gå opp på taket mens det blåser.
+
+## Steder
+
+- [Taktekker i Oslo](https://takjobben.no/taktekker-oslo/): Nytt tak med takstein i Oslo koster ofte 1 700 til 3 500 kr per m² ferdig lagt. 54 prosent av småhusene er bygget mellom 1946 og 1990, så mange tak er modne for bytte.
+- [Taktekker i Bærum](https://takjobben.no/taktekker-baerum/): Nytt tak med takstein i Bærum koster ofte 1 700 til 3 500 kr per m² ferdig lagt. 67 prosent av småhusene er bygget mellom 1946 og 1990, så mange tak er modne for bytte.
+- [Taktekker i Asker](https://takjobben.no/taktekker-asker/): Nytt tak med takstein i Asker koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om snøfanger, for det kan ligge over 230 kg snø per m².
+- [Taktekker i Lillestrøm](https://takjobben.no/taktekker-lillestrom/): Nytt tak med takstein i Lillestrøm koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om snøfanger, for det kan ligge over 190 kg snø per m².
+- [Taktekker i Nordre Follo](https://takjobben.no/taktekker-nordre-follo/): Nytt tak med takstein i Nordre Follo koster ofte 1 700 til 3 500 kr per m² ferdig lagt. 64 prosent av småhusene er bygget mellom 1946 og 1990, så mange tak er modne for bytte.
+- [Taktekker i Lørenskog](https://takjobben.no/taktekker-lorenskog/): Nytt tak med takstein i Lørenskog koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om snøfanger, for det kan ligge over 140 kg snø per m².
+- [Taktekker i Stavanger](https://takjobben.no/taktekker-stavanger/): Nytt tak med takstein i Stavanger koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om ekstra feste, for Stavanger har rundt 14 dager i året med mye vind.
+- [Taktekker i Sandnes](https://takjobben.no/taktekker-sandnes/): Nytt tak med takstein i Sandnes koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om ekstra feste, for Sandnes har rundt 14 dager i året med mye vind.
+- [Taktekker i Sola](https://takjobben.no/taktekker-sola/): Nytt tak med takstein i Sola koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om ekstra feste, for Sola har rundt 21 dager i året med mye vind.
+- [Taktekker i Haugesund](https://takjobben.no/taktekker-haugesund/): Nytt tak med takstein i Haugesund koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om ekstra feste, for Haugesund har rundt 24 dager i året med mye vind.
+- [Taktekker på Karmøy](https://takjobben.no/taktekker-karmoy/): Nytt tak med takstein på Karmøy koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om ekstra feste, for Karmøy har rundt 14 dager i året med mye vind.
+- [Taktekker i Bergen](https://takjobben.no/taktekker-bergen/): Nytt tak med takstein i Bergen koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Undertak og beslag må være skikkelig, for det kommer 2 779 mm nedbør i året.
+- [Taktekker i Trondheim](https://takjobben.no/taktekker-trondheim/): Nytt tak med takstein i Trondheim koster ofte 1 700 til 3 500 kr per m² ferdig lagt. 60 prosent av småhusene er bygget mellom 1946 og 1990, så mange tak er modne for bytte.
+- [Taktekker i Drammen](https://takjobben.no/taktekker-drammen/): Nytt tak med takstein i Drammen koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om snøfanger, for det kan ligge over 160 kg snø per m².
+- [Taktekker i Kristiansand](https://takjobben.no/taktekker-kristiansand/): Nytt tak med takstein i Kristiansand koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om ekstra feste, for Kristiansand har rundt 8 dager i året med mye vind.
+- [Taktekker i Fredrikstad](https://takjobben.no/taktekker-fredrikstad/): Nytt tak med takstein i Fredrikstad koster ofte 1 700 til 3 500 kr per m² ferdig lagt. 54 prosent av småhusene er bygget mellom 1946 og 1990, så mange tak er modne for bytte.
+- [Taktekker i Sarpsborg](https://takjobben.no/taktekker-sarpsborg/): Nytt tak med takstein i Sarpsborg koster ofte 1 700 til 3 500 kr per m² ferdig lagt. 58 prosent av småhusene er bygget mellom 1946 og 1990, så mange tak er modne for bytte.
+- [Taktekker i Moss](https://takjobben.no/taktekker-moss/): Nytt tak med takstein i Moss koster ofte 1 700 til 3 500 kr per m² ferdig lagt. 58 prosent av småhusene er bygget mellom 1946 og 1990, så mange tak er modne for bytte.
+- [Taktekker i Sandefjord](https://takjobben.no/taktekker-sandefjord/): Nytt tak med takstein i Sandefjord koster ofte 1 700 til 3 500 kr per m² ferdig lagt. 50 prosent av småhusene er bygget mellom 1946 og 1990, så mange tak er modne for bytte.
+- [Taktekker i Tønsberg](https://takjobben.no/taktekker-tonsberg/): Nytt tak med takstein i Tønsberg koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om snøfanger, for det kan ligge over 140 kg snø per m².
+- [Taktekker i Larvik](https://takjobben.no/taktekker-larvik/): Nytt tak med takstein i Larvik koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om snøfanger, for det kan ligge over 160 kg snø per m².
+- [Taktekker i Skien](https://takjobben.no/taktekker-skien/): Nytt tak med takstein i Skien koster ofte 1 700 til 3 500 kr per m² ferdig lagt. 54 prosent av småhusene er bygget mellom 1946 og 1990, så mange tak er modne for bytte.
+- [Taktekker i Ålesund](https://takjobben.no/taktekker-alesund/): Nytt tak med takstein i Ålesund koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om ekstra feste, for Ålesund har rundt 19 dager i året med mye vind.
+- [Taktekker i Tromsø](https://takjobben.no/taktekker-tromso/): Nytt tak med takstein i Tromsø koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om ekstra feste, for Tromsø har rundt 22 dager i året med mye vind.
+- [Taktekker i Bodø](https://takjobben.no/taktekker-bodo/): Nytt tak med takstein i Bodø koster ofte 1 700 til 3 500 kr per m² ferdig lagt. Be om ekstra feste, for Bodø har rundt 49 dager i året med mye vind.
 
 ## Om
 
 - [Forsiden](https://takjobben.no/): Fortell hva taket trenger, så finner vi firmaene som passer. Få inntil fire tilbud på nytt tak, reparasjon eller blikkenslager. Gratis og uforpliktende.
+- [Alle priser og guider](https://takjobben.no/guider/): Alle prisene og guidene våre om taktekking og blikkenslagerarbeid i én oversikt, skrevet for huseiere.
+- [Alle steder](https://takjobben.no/steder/): Finn taktekker der du bor. Se vær, boligalder, lokale regler og priser for 25 byer og kommuner.
 - [Slik velger vi firmaer](https://takjobben.no/slik-velger-vi/): Se hva vi sjekker før et takfirma får være med, og hvordan vi velger inntil fire til din jobb.
 - [For bedrifter](https://takjobben.no/for-bedrifter/): For taktekkere og blikkenslagere. Registrer firmaet og få de tre første kundene gratis. Deretter 395 kr per kunde, uten binding.
 - [Om oss](https://takjobben.no/om-oss/): Takjobben drives av Arcads, et norsk markedsføringsbyrå. Les hvem vi er og hvordan vi tjener penger.
