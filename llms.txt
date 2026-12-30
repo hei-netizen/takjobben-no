@@ -1,0 +1,27 @@
+# Takjobben
+
+> Takjobben er en gratis norsk tjeneste der huseiere får inntil fire tilbud på takarbeid. Nettstedet har også priser og guider om nytt tak, taktekkere og blikkenslagere. Drives av Arcads ANS.
+
+## Tjenester og priser
+
+- [Taktekker](https://takjobben.no/taktekker/): En taktekker legger og reparerer tak. Timeprisen ligger på 940 til 1 450 kr, men de fleste jobber får fast pris per kvadratmeter. Be alltid om befaring, siden undertaket avgjør mye av prisen.
+- [Hva koster nytt tak?](https://takjobben.no/nytt-tak-pris/): Et nytt tak med takstein koster vanligvis 1 700 til 3 500 kr per kvadratmeter, med arbeid og materialer. På et tak på 150 m² blir det 255 000 til 525 000 kr. Snittet hos Byggstart er 2 300 kr per kvadratmeter.
+- [Blikkenslager](https://takjobben.no/blikkenslager/): En blikkenslager lager og monterer beslag, takrenner og tak i metall. Beslag rundt pipa og nye takrenner på en enebolig koster ofte 30 000 til 70 000 kr til sammen. Små jobber får gjerne en minstepris.
+- [Taklekkasje](https://takjobben.no/taklekkasje/): Sett noe under dryppet, flytt det som kan bli ødelagt, og ta bilder. Meld fra til forsikringsselskapet før du reparerer noe varig. Å tette en lekkasje koster ofte 3 000 til 15 000 kr.
+- [Takrenner](https://takjobben.no/takrenner/): Takrenner må byttes når de lekker i skjøtene, ruster eller har mistet fallet. Prisen avhenger mest av antall meter, høyden på huset og materialet. Ta dem samtidig med taket hvis taket snart skal byttes.
+- [Bytte tak](https://takjobben.no/bytte-tak/): Å bytte tak betyr å rive den gamle tekkingen, sjekke undertaket og legge nytt. Regn med 1 700 til 3 500 kr per m² med takstein. Du slipper ofte å søke når det nye taket ligner det gamle, men sjekk med kommunen.
+
+## Guider
+
+- [Når må taket byttes?](https://takjobben.no/guider/nar-ma-taket-byttes/): Takstein varer i 40 til 80 år, shingel i 30 til 40 og papp i 25 til 30. Se etter fukt på loftet, knuste steiner og løse beslag. Er undertaket råttent, må taket gjøres noe med uansett alder.
+- [Må jeg søke for å bytte tak?](https://takjobben.no/guider/ma-jeg-soke-for-a-bytte-tak/): Du slipper vanligvis å søke når du legger omtrent samme tak igjen. Du må regne med å søke hvis huset er verneverdig, hvis taket får et helt annet uttrykk, eller hvis du endrer bæringen.
+- [Takstein, stål eller shingel?](https://takjobben.no/guider/takstein-stal-eller-shingel/): Takstein varer lengst for pengene på et vanlig skrått tak. Stål er lett og passer hus som ikke tåler tung stein. Shingel er rimeligst og passer godt på garasje og hytte. På flate tak brukes papp.
+- [Slik sammenligner du taktilbud](https://takjobben.no/guider/sammenligne-taktilbud/): Sjekk at alle tilbudene gjelder samme jobb. Se etter stillas, riving, bortkjøring, undertak, beslag og mva. Mangler noe, ber du firmaet prise det før du sammenligner.
+
+## Om
+
+- [Forsiden](https://takjobben.no/): Fortell hva taket trenger, så finner vi firmaene som passer. Få inntil fire tilbud på nytt tak, reparasjon eller blikkenslager. Gratis og uforpliktende.
+- [Slik velger vi firmaer](https://takjobben.no/slik-velger-vi/): Se hva vi sjekker før et takfirma får være med, og hvordan vi velger inntil fire til din jobb.
+- [For bedrifter](https://takjobben.no/for-bedrifter/): For taktekkere og blikkenslagere. Registrer firmaet og få de tre første kundene gratis. Deretter 395 kr per kunde, uten binding.
+- [Om oss](https://takjobben.no/om-oss/): Takjobben drives av Arcads, et norsk markedsføringsbyrå. Les hvem vi er og hvordan vi tjener penger.
+- [Personvern](https://takjobben.no/personvern/): Slik behandler Takjobben opplysningene du sender inn.
